@@ -1,0 +1,180 @@
+footer {
+  margin-top: 90px;
+  background-color: #201f1f;
+  color: white;
+  width: 100%;
+  height: 330px;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 40px;
+}
+footer .abb {
+  display: flex;
+  align-items: baseline;
+}
+footer img {
+  width: 300px;
+  height: 100px;
+}
+footer a {
+  color: white;
+  text-decoration: none;
+}
+footer a:hover {
+  color: rgb(213, 211, 211);
+}
+footer .email {
+  padding-right: 20px;
+}
+footer .dvd {
+  padding-left: 20px;
+}
+footer .dvd .txt {
+  margin-top: 10px;
+}
+footer .dfd {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+footer .input-container {
+  position: relative;
+  width: 400px;
+  border-bottom: 1px solid #555;
+  padding-bottom: 5px;
+}
+footer .custom-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 18px;
+  padding: 10px 40px 10px 0;
+}
+footer .custom-input::-moz-placeholder {
+  color: #ccc;
+  opacity: 0.8;
+}
+footer .custom-input::placeholder {
+  color: #ccc;
+  opacity: 0.8;
+}
+footer .send-btn {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+footer .send-btn svg {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.2s;
+}
+footer .send-btn:hover svg {
+  transform: scale(1.1);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  position: fixed;
+  top: 0;
+  background-color: white;
+  width: 100%;
+  height: 80px;
+  z-index: 1000000;
+}
+header img {
+  width: 110px;
+  height: 40px;
+  margin: 20px;
+}
+header a {
+  text-decoration: none;
+  color: grey;
+}
+header a:hover {
+  color: black;
+}
+header .left {
+  display: flex;
+  gap: 20px;
+}
+header .nav {
+  margin-top: 10px;
+  display: flex;
+  gap: 20px;
+}
+header .right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+header i {
+  color: black;
+}
+
+#hero {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 90px;
+  width: 100%;
+}
+#hero img {
+  width: 760px;
+  height: 600px;
+}
+#hero h1 {
+  margin: 120px;
+}
+
+#all-cards {
+  text-align: center;
+  margin-top: 90px;
+}
+#all-cards .cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+#all-cards .card {
+  border: none;
+  align-items: center;
+}
+#all-cards img {
+  width: 280px;
+  height: 280px;
+}
+
+#trend {
+  text-align: center;
+  margin-top: 90px;
+}
+#trend .all-carts {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+#trend .all-carts img {
+  width: 195px;
+  height: 220px;
+}
+
+#logos {
+  margin-top: 140px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+#logos img {
+  width: 179px;
+  height: 70px;
+}/*# sourceMappingURL=style.css.map */

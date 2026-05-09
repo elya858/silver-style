@@ -1,0 +1,62 @@
+
+#hero{
+
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 90px;
+    width: 100%;
+    img{
+        width: 760px;
+        height: 600px;
+        
+    }
+    h1{
+        margin: 120px;
+    }
+}
+#all-cards{
+    text-align: center;
+    margin-top: 90px;
+    .cards{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .card{
+        border: none;
+        align-items: center;
+       
+        
+    }
+    img{
+        width: 280px;
+        height: 280px;
+    }
+    
+}
+
+#trend{
+   text-align: center;
+   margin-top: 90px;
+    .all-carts{
+     display: flex;
+    justify-content: space-around;
+    text-align: center;
+         img{
+        width: 195px;
+        height: 220px;
+    }
+
+}
+}
+#logos{
+    margin-top: 140px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    img{
+        width: 179px;
+        height: 70px;
+    }
+}
